@@ -535,6 +535,19 @@ export const articles: Article[] = [
     tags: ['transicion energetica', 'minerales criticos', 'cooperacion'],
     image: '/images/articles/pacific-conference-2026.jpg',
   },
+  {
+    id: '49',
+    slug: 'sma-anglo-american-los-bronces',
+    title: 'La SMA cita a Anglo American por una contingencia en Los Bronces',
+    excerpt: 'La Superintendencia del Medio Ambiente dictó medidas urgentes y citó a representantes de Anglo American por una contingencia en Los Bronces. Qué se sabe del caso.',
+    category: 'medio-ambiente',
+    type: 'noticia',
+    author: 'Redacción 30mas',
+    date: '2026-12-03',
+    readTime: '2 min',
+    tags: ['sma', 'mineria', 'fiscalizacion ambiental'],
+    image: '/images/articles/sma-anglo-american-los-bronces.jpg',
+  },
 ]
 
 export const publishedArticles = () => articles.filter((a) => !a.draft)
