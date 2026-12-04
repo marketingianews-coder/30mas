@@ -444,6 +444,19 @@ export const articles: Article[] = [
     tags: ['clima', 'tormentas electricas', 'meteorologia'],
     image: '/images/articles/alerta-tormentas-electricas.jpg',
   },
+  {
+    id: '42',
+    slug: 'el-nino-2026-intenso',
+    title: 'El Niño 2026, el más intenso desde que hay registros satelitales',
+    excerpt: 'Chile atraviesa un fenómeno de El Niño que sería el más intenso desde el inicio de las mediciones satelitales, con su máximo previsto para las próximas semanas.',
+    category: 'medio-ambiente',
+    type: 'reportaje',
+    author: 'Redacción 30mas',
+    date: '2026-12-03',
+    readTime: '2 min',
+    tags: ['el nino', 'clima', 'medio ambiente'],
+    image: '/images/articles/el-nino-2026-intenso.jpg',
+  },
 ]
 
 export const publishedArticles = () => articles.filter((a) => !a.draft)
