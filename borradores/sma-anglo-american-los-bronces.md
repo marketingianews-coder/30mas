@@ -6,6 +6,7 @@ category: medio-ambiente
 type: noticia
 date: 2026-12-03
 tags: [sma, mineria, fiscalizacion ambiental]
+image: '/images/articles/sma-anglo-american-los-bronces.jpg'
 ---
 
 La Superintendencia del Medio Ambiente (SMA) adoptó medidas urgentes respecto de una contingencia en la operación Los Bronces, de Anglo American, y citó a representantes de la compañía a declarar. La acción del organismo fiscalizador pone el foco en el rol de la regulación ambiental sobre la gran minería, una actividad central para la economía del país y a la vez sometida a estricto escrutinio.
