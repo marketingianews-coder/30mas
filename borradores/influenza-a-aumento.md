@@ -6,6 +6,7 @@ category: salud
 type: noticia
 date: 2026-12-03
 tags: [influenza, salud, prevencion]
+image: '/images/articles/influenza-a-aumento.jpg'
 ---
 
 El Ministerio de Salud reportó un aumento en la circulación de Influenza A y reforzó el llamado a la prevención. El alza de casos recuerda que los virus respiratorios no desaparecen fuera del invierno y que las medidas básicas de cuidado siguen siendo la primera línea de defensa, especialmente para los grupos de mayor riesgo.
