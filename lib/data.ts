@@ -548,6 +548,19 @@ export const articles: Article[] = [
     tags: ['sma', 'mineria', 'fiscalizacion ambiental'],
     image: '/images/articles/sma-anglo-american-los-bronces.jpg',
   },
+  {
+    id: '50',
+    slug: 'vih-record-tratamiento',
+    title: 'Día Mundial del Sida: Chile alcanza un récord en tratamiento del VIH',
+    excerpt: 'Chile llegó a su mayor número de personas en tratamiento del VIH en cinco años. El desafío sigue siendo la detección oportuna de quienes aún no reciben terapia.',
+    category: 'salud',
+    type: 'noticia',
+    author: 'Redacción 30mas',
+    date: '2026-12-03',
+    readTime: '2 min',
+    tags: ['vih', 'salud publica', 'prevencion'],
+    image: '/images/articles/vih-record-tratamiento.jpg',
+  },
 ]
 
 export const publishedArticles = () => articles.filter((a) => !a.draft)
