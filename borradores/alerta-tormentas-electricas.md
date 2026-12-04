@@ -6,6 +6,7 @@ category: chile
 type: noticia
 date: 2026-12-03
 tags: [clima, tormentas electricas, meteorologia]
+image: '/images/articles/alerta-tormentas-electricas.jpg'
 ---
 
 La Dirección Meteorológica de Chile emitió un aviso por probables tormentas eléctricas que afectarían a siete regiones del país entre la tarde del viernes y la noche del sábado. El fenómeno, propio de esta época en la cordillera y zonas aledañas, obliga a tomar precauciones especialmente a quienes planean actividades al aire libre durante el fin de semana.
