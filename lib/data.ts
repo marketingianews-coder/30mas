@@ -496,6 +496,19 @@ export const articles: Article[] = [
     tags: ['crisis humanitaria', 'hambruna', 'africa'],
     image: '/images/articles/hambre-africa-oriental.jpg',
   },
+  {
+    id: '46',
+    slug: 'hepatitis-autoinmune-mujeres',
+    title: 'Suben las hospitalizaciones por hepatitis autoinmune en Chile',
+    excerpt: 'Chile detectó un aumento de hospitalizaciones por hepatitis autoinmune, con cerca del 80% de los casos en mujeres. Qué es esta enfermedad y por qué conviene conocerla.',
+    category: 'salud',
+    type: 'reportaje',
+    author: 'Redacción 30mas',
+    date: '2026-12-03',
+    readTime: '2 min',
+    tags: ['hepatitis autoinmune', 'salud', 'mujeres'],
+    image: '/images/articles/hepatitis-autoinmune-mujeres.jpg',
+  },
 ]
 
 export const publishedArticles = () => articles.filter((a) => !a.draft)
