@@ -509,6 +509,19 @@ export const articles: Article[] = [
     tags: ['hepatitis autoinmune', 'salud', 'mujeres'],
     image: '/images/articles/hepatitis-autoinmune-mujeres.jpg',
   },
+  {
+    id: '47',
+    slug: 'influenza-a-aumento',
+    title: 'Influenza A en aumento: el llamado a reforzar la prevención',
+    excerpt: 'El Ministerio de Salud reportó un alza en la circulación de Influenza A y reforzó el llamado a la prevención. Qué medidas ayudan a reducir el contagio.',
+    category: 'salud',
+    type: 'noticia',
+    author: 'Redacción 30mas',
+    date: '2026-12-03',
+    readTime: '2 min',
+    tags: ['influenza', 'salud', 'prevencion'],
+    image: '/images/articles/influenza-a-aumento.jpg',
+  },
 ]
 
 export const publishedArticles = () => articles.filter((a) => !a.draft)
