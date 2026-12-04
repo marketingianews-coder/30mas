@@ -483,6 +483,19 @@ export const articles: Article[] = [
     tags: ['fin de semana largo', 'panoramas', 'clima'],
     image: '/images/articles/fin-de-semana-largo-clima.jpg',
   },
+  {
+    id: '45',
+    slug: 'hambre-africa-oriental',
+    title: 'El hambre amenaza a millones en Sudán, Sudán del Sur y Somalia',
+    excerpt: 'Millones de personas están al borde de una catástrofe alimentaria en África, por la combinación de conflictos armados, clima extremo y alza de precios de los alimentos.',
+    category: 'internacional',
+    type: 'noticia',
+    author: 'Redacción 30mas',
+    date: '2026-12-03',
+    readTime: '2 min',
+    tags: ['crisis humanitaria', 'hambruna', 'africa'],
+    image: '/images/articles/hambre-africa-oriental.jpg',
+  },
 ]
 
 export const publishedArticles = () => articles.filter((a) => !a.draft)
