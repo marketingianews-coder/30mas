@@ -431,6 +431,19 @@ export const articles: Article[] = [
     readTime: '2 min',
     tags: ['combustibles', 'camioneros', 'gobierno', 'movilizaciones'],
   },
+  {
+    id: '41',
+    slug: 'alerta-tormentas-electricas',
+    title: 'Alerta por tormentas eléctricas: siete regiones en aviso',
+    excerpt: 'La Dirección Meteorológica emitió un aviso por probables tormentas eléctricas para siete regiones entre el viernes y el sábado. Dónde y cuándo se esperan.',
+    category: 'chile',
+    type: 'noticia',
+    author: 'Redacción 30mas',
+    date: '2026-12-03',
+    readTime: '2 min',
+    tags: ['clima', 'tormentas electricas', 'meteorologia'],
+    image: '/images/articles/alerta-tormentas-electricas.jpg',
+  },
 ]
 
 export const publishedArticles = () => articles.filter((a) => !a.draft)
