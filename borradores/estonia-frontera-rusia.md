@@ -6,6 +6,7 @@ category: internacional
 type: noticia
 date: 2026-12-03
 tags: [estonia, rusia, seguridad europa]
+image: '/images/articles/estonia-frontera-rusia.jpg'
 ---
 
 Estonia cerró sus cinco pasos fronterizos con Rusia después de que su servicio de inteligencia interior atribuyera a Moscú dos operaciones de sabotaje contra empresas de defensa estonias. La medida, de alto impacto simbólico y práctico, refleja el clima de tensión que persiste entre Rusia y los países del flanco oriental de la OTAN.
