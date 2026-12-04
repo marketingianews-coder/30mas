@@ -6,6 +6,7 @@ category: medio-ambiente
 type: reportaje
 date: 2026-12-03
 tags: [el nino, clima, medio ambiente]
+image: '/images/articles/el-nino-2026-intenso.jpg'
 ---
 
 Chile vive un fenómeno de El Niño que, según los registros disponibles, sería el más intenso desde que existen mediciones satelitales, y alcanzaría su punto máximo en las próximas semanas. El evento tiene implicancias que van más allá del clima diario: afecta las lluvias, las temperaturas del mar y, en cadena, a la pesca, la agricultura y la gestión del agua.
