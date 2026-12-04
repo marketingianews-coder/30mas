@@ -470,6 +470,19 @@ export const articles: Article[] = [
     tags: ['estonia', 'rusia', 'seguridad europa'],
     image: '/images/articles/estonia-frontera-rusia.jpg',
   },
+  {
+    id: '44',
+    slug: 'fin-de-semana-largo-clima',
+    title: 'Fin de semana largo: cómo planificarlo con el clima inestable',
+    excerpt: 'Llega un fin de semana largo con pronóstico de tormentas eléctricas en varias regiones. Claves para organizar paseos y viajes sin que el clima arruine los planes.',
+    category: 'estilo-de-vida',
+    type: 'noticia',
+    author: 'Redacción 30mas',
+    date: '2026-12-03',
+    readTime: '2 min',
+    tags: ['fin de semana largo', 'panoramas', 'clima'],
+    image: '/images/articles/fin-de-semana-largo-clima.jpg',
+  },
 ]
 
 export const publishedArticles = () => articles.filter((a) => !a.draft)
