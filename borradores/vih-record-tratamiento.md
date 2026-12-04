@@ -6,6 +6,7 @@ category: salud
 type: noticia
 date: 2026-12-03
 tags: [vih, salud publica, prevencion]
+image: '/images/articles/vih-record-tratamiento.jpg'
 ---
 
 En el marco del Día Mundial del Sida, Chile registró su mayor número de personas recibiendo tratamiento contra el VIH en los últimos cinco años. El dato, destacado por especialistas del área, marca un avance en el acceso a terapia, pero también pone el foco en una brecha que persiste: las personas diagnosticadas que aún no están en tratamiento y la importancia de la detección a tiempo.
