@@ -6,6 +6,7 @@ category: internacional
 type: noticia
 date: 2026-12-03
 tags: [crisis humanitaria, hambruna, africa]
+image: '/images/articles/hambre-africa-oriental.jpg'
 ---
 
 Millones de personas en Sudán, Sudán del Sur y Somalia se encuentran al borde de una catástrofe alimentaria, según advertencias de organismos internacionales. La combinación de conflictos armados, fenómenos climáticos extremos y el encarecimiento de los alimentos agrava una crisis que amenaza con derivar en hambruna en varias zonas de la región.
