@@ -6,6 +6,7 @@ category: ciencia
 type: noticia
 date: 2026-12-03
 tags: [transicion energetica, minerales criticos, cooperacion]
+image: '/images/articles/pacific-conference-2026.jpg'
 ---
 
 Durante el 3 y 4 de diciembre, autoridades, diplomáticos, académicos y representantes del sector productivo se reunieron en Santiago y Valparaíso en el marco de la Pacific Conference 2026. La cita abordó desafíos que marcarán las próximas décadas: la transición energética, los minerales críticos, la innovación tecnológica, la conectividad portuaria y la cooperación científica en la cuenca del Pacífico.
