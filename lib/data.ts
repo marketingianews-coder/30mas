@@ -522,6 +522,19 @@ export const articles: Article[] = [
     tags: ['influenza', 'salud', 'prevencion'],
     image: '/images/articles/influenza-a-aumento.jpg',
   },
+  {
+    id: '48',
+    slug: 'pacific-conference-2026',
+    title: 'Pacific Conference 2026: minerales críticos y transición energética',
+    excerpt: 'Autoridades, diplomáticos y académicos abordaron en Santiago y Valparaíso la transición energética, los minerales críticos y la cooperación científica en el Pacífico.',
+    category: 'ciencia',
+    type: 'noticia',
+    author: 'Redacción 30mas',
+    date: '2026-12-03',
+    readTime: '2 min',
+    tags: ['transicion energetica', 'minerales criticos', 'cooperacion'],
+    image: '/images/articles/pacific-conference-2026.jpg',
+  },
 ]
 
 export const publishedArticles = () => articles.filter((a) => !a.draft)
