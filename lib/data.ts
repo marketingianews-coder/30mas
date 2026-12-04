@@ -457,6 +457,19 @@ export const articles: Article[] = [
     tags: ['el nino', 'clima', 'medio ambiente'],
     image: '/images/articles/el-nino-2026-intenso.jpg',
   },
+  {
+    id: '43',
+    slug: 'estonia-frontera-rusia',
+    title: 'Estonia cierra su frontera con Rusia tras denunciar sabotajes',
+    excerpt: 'Estonia cerró sus pasos fronterizos con Rusia luego de atribuir a Moscú dos operaciones de sabotaje contra empresas de defensa. Qué hay detrás de la decisión.',
+    category: 'internacional',
+    type: 'noticia',
+    author: 'Redacción 30mas',
+    date: '2026-12-03',
+    readTime: '2 min',
+    tags: ['estonia', 'rusia', 'seguridad europa'],
+    image: '/images/articles/estonia-frontera-rusia.jpg',
+  },
 ]
 
 export const publishedArticles = () => articles.filter((a) => !a.draft)
