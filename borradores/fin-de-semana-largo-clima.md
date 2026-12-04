@@ -6,6 +6,7 @@ category: estilo-de-vida
 type: noticia
 date: 2026-12-03
 tags: [fin de semana largo, panoramas, clima]
+image: '/images/articles/fin-de-semana-largo-clima.jpg'
 ---
 
 El fin de semana largo invita a salir, pero este viene con una advertencia: el pronóstico anticipa probables tormentas eléctricas en varias regiones entre el viernes y el sábado. Con un poco de planificación, es posible disfrutar los días libres y, al mismo tiempo, evitar que un cambio de clima termine arruinando el panorama o, peor, generando un riesgo.
