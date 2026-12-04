@@ -6,6 +6,7 @@ category: salud
 type: reportaje
 date: 2026-12-03
 tags: [hepatitis autoinmune, salud, mujeres]
+image: '/images/articles/hepatitis-autoinmune-mujeres.jpg'
 ---
 
 Un fenómeno llamó la atención del ámbito médico en Chile: el aumento de hospitalizaciones por hepatitis autoinmune, una condición en la que casi el 80% de los casos corresponde a mujeres. Se trata de una enfermedad poco conocida por el público general, pero cuyo diagnóstico oportuno cambia de forma importante el pronóstico.
