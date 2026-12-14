@@ -10,7 +10,7 @@ updated: '2026-12-13'
 draft: true
 keyword_principal: 'alimentación en verano'
 fuentes: []
-image: ''
+image: '/images/articles/alimentacion-en-verano-como-hidratarte-y-comer-mejor-con-el-calor.jpg'
 ---
 
 # Alimentación en verano: cómo hidratarte y comer mejor con el calor
