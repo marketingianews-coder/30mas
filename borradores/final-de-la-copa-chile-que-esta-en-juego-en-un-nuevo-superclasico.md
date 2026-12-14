@@ -10,7 +10,7 @@ updated: '2026-12-13'
 draft: true
 keyword_principal: 'final copa chile superclásico'
 fuentes: []
-image: ''
+image: '/images/articles/final-de-la-copa-chile-que-esta-en-juego-en-un-nuevo-superclasico.jpg'
 ---
 
 # Final de la Copa Chile: qué está en juego en un nuevo Superclásico
