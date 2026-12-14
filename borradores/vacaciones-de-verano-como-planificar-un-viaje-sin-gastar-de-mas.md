@@ -10,7 +10,7 @@ updated: '2026-12-13'
 draft: true
 keyword_principal: 'vacaciones de verano chile'
 fuentes: []
-image: ''
+image: '/images/articles/vacaciones-de-verano-como-planificar-un-viaje-sin-gastar-de-mas.jpg'
 ---
 
 # Vacaciones de verano: cómo planificar un viaje sin gastar de más
