@@ -10,7 +10,7 @@ updated: '2026-12-13'
 draft: true
 keyword_principal: 'autos eléctricos en chile'
 fuentes: []
-image: ''
+image: '/images/articles/movilidad-electrica-en-chile-conviene-cambiarse-al-auto-electrico.jpg'
 ---
 
 # Movilidad eléctrica en Chile: ¿conviene cambiarse al auto eléctrico?
