@@ -10,7 +10,7 @@ updated: '2026-12-13'
 draft: true
 keyword_principal: 'economía mundial 2027'
 fuentes: []
-image: ''
+image: '/images/articles/economia-global-2027-las-tendencias-que-marcaran-el-ano.jpg'
 ---
 
 # Economía global 2027: las tendencias que marcarán el año
