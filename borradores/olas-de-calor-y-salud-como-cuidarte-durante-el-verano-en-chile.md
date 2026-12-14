@@ -10,7 +10,7 @@ updated: '2026-12-13'
 draft: true
 keyword_principal: 'olas de calor y salud'
 fuentes: []
-image: ''
+image: '/images/articles/olas-de-calor-y-salud-como-cuidarte-durante-el-verano-en-chile.jpg'
 ---
 
 # Olas de calor y salud: cómo cuidarte durante el verano en Chile
