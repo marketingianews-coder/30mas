@@ -10,7 +10,7 @@ updated: '2026-12-13'
 draft: true
 keyword_principal: 'turismo de verano chile'
 fuentes: []
-image: ''
+image: '/images/articles/verano-en-chile-turismo-interno-destinos-y-lo-que-mueve-la-economia-lo.jpg'
 ---
 
 # Verano en Chile: turismo interno, destinos y lo que mueve la economía local
