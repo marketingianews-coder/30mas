@@ -10,7 +10,7 @@ updated: '2026-12-13'
 draft: true
 keyword_principal: 'inteligencia artificial y ciencia'
 fuentes: []
-image: ''
+image: '/images/articles/inteligencia-artificial-y-ciencia-como-esta-cambiando-la-investigacion.jpg'
 ---
 
 # Inteligencia artificial y ciencia: cómo está cambiando la investigación
