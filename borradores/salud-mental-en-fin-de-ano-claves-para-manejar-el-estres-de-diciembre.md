@@ -10,7 +10,7 @@ updated: '2026-12-13'
 draft: true
 keyword_principal: 'salud mental fin de año'
 fuentes: []
-image: ''
+image: '/images/articles/salud-mental-en-fin-de-ano-claves-para-manejar-el-estres-de-diciembre.jpg'
 ---
 
 # Salud mental en fin de año: claves para manejar el estrés de diciembre
