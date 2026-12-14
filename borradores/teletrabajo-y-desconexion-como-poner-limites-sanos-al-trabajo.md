@@ -10,7 +10,7 @@ updated: '2026-12-13'
 draft: true
 keyword_principal: 'teletrabajo y desconexión'
 fuentes: []
-image: ''
+image: '/images/articles/teletrabajo-y-desconexion-como-poner-limites-sanos-al-trabajo.jpg'
 ---
 
 # Teletrabajo y desconexión: cómo poner límites sanos al trabajo
