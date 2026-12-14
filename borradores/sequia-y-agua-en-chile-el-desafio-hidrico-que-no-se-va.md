@@ -10,7 +10,7 @@ updated: '2026-12-13'
 draft: true
 keyword_principal: 'sequía y agua en chile'
 fuentes: []
-image: ''
+image: '/images/articles/sequia-y-agua-en-chile-el-desafio-hidrico-que-no-se-va.jpg'
 ---
 
 # Sequía y agua en Chile: el desafío hídrico que no se va
