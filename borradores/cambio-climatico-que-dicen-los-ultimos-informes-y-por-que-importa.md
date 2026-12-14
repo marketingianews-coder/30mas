@@ -10,7 +10,7 @@ updated: '2026-12-13'
 draft: true
 keyword_principal: 'cambio climático informes'
 fuentes: []
-image: ''
+image: '/images/articles/cambio-climatico-que-dicen-los-ultimos-informes-y-por-que-importa.jpg'
 ---
 
 # Cambio climático: qué dicen los últimos informes y por qué importa
