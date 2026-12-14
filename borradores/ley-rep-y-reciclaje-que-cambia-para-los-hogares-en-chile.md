@@ -10,7 +10,7 @@ updated: '2026-12-13'
 draft: true
 keyword_principal: 'ley rep reciclaje'
 fuentes: []
-image: ''
+image: '/images/articles/ley-rep-y-reciclaje-que-cambia-para-los-hogares-en-chile.jpg'
 ---
 
 # Ley REP y reciclaje: qué cambia para los hogares en Chile
