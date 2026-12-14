@@ -10,7 +10,7 @@ updated: '2026-12-13'
 draft: true
 keyword_principal: 'redes sociales y debate público'
 fuentes: []
-image: ''
+image: '/images/articles/la-conversacion-digital-como-las-redes-moldean-el-debate-publico.jpg'
 ---
 
 # La conversación digital: cómo las redes moldean el debate público
