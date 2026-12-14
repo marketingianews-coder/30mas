@@ -10,7 +10,7 @@ updated: '2026-12-13'
 draft: true
 keyword_principal: 'hábitos saludables año nuevo'
 fuentes: []
-image: ''
+image: '/images/articles/habitos-saludables-para-empezar-el-ano-metas-realistas-que-si-funcionan.jpg'
 ---
 
 # Hábitos saludables para empezar el año: metas realistas que sí funcionan
