@@ -10,7 +10,7 @@ updated: '2026-12-16'
 draft: true
 keyword_principal: 'Banco Central alza tasa TPM'
 
-image: ''
+image: '/images/articles/banco-central-tpm-posible-alza-tasa-ife.jpg'
 ---
 
 # El Banco Central y la tasa de interés: señales de un posible ajuste al alza en medio del debate por el IFE
