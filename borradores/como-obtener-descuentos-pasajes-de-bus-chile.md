@@ -10,7 +10,7 @@ updated: '2026-12-16'
 draft: true
 keyword_principal: 'descuentos en pasajes de bus'
 
-image: ''
+image: '/images/articles/como-obtener-descuentos-pasajes-de-bus-chile.jpg'
 ---
 
 # Cómo obtener descuentos en pasajes de bus: anticipación, tarjetas y trucos para viajar más barato
