@@ -10,7 +10,7 @@ updated: '2026-12-16'
 draft: true
 keyword_principal: 'descuentos en bencina'
 
-image: ''
+image: '/images/articles/como-obtener-descuentos-en-bencina-chile.jpg'
 ---
 
 # Cómo obtener descuentos en bencina: apps, tarjetas y programas de puntos para gastar menos
