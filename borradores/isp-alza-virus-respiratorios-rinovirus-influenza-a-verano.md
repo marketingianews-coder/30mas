@@ -10,7 +10,7 @@ updated: '2026-12-16'
 draft: true
 keyword_principal: 'alza virus respiratorios ISP diciembre'
 
-image: ''
+image: '/images/articles/isp-alza-virus-respiratorios-rinovirus-influenza-a-verano.jpg'
 ---
 
 # Virus respiratorios al alza antes del verano: el ISP ve más rinovirus e influenza A en diciembre
