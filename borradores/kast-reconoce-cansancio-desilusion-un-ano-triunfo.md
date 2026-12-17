@@ -10,7 +10,7 @@ updated: '2026-12-16'
 draft: true
 keyword_principal: 'Kast cansancio desilusión balance'
 
-image: ''
+image: '/images/articles/kast-reconoce-cansancio-desilusion-un-ano-triunfo.jpg'
 ---
 
 # A un año de su triunfo, Kast admite el cansancio y la desilusión de parte de la ciudadanía
