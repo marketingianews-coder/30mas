@@ -10,7 +10,7 @@ updated: '2026-12-16'
 draft: true
 keyword_principal: 'cómo usar el cupón de gas'
 
-image: ''
+image: '/images/articles/como-usar-el-cupon-de-gas-requisitos-pasos.jpg'
 ---
 
 # Cupón de gas: qué es, quién puede usarlo y cómo se activa paso a paso
