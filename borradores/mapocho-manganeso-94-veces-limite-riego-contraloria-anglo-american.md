@@ -10,7 +10,7 @@ updated: '2026-12-16'
 draft: true
 keyword_principal: 'manganeso río Mapocho riego'
 
-image: ''
+image: '/images/articles/mapocho-manganeso-94-veces-limite-riego-contraloria-anglo-american.jpg'
 ---
 
 # Manganeso en el Mapocho: el agua llegó a casi 94 veces el límite para riego y el caso escala a Contraloría
