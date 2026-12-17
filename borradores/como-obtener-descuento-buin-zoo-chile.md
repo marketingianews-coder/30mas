@@ -10,7 +10,7 @@ updated: '2026-12-16'
 draft: true
 keyword_principal: 'descuento Buin Zoo'
 
-image: ''
+image: '/images/articles/como-obtener-descuento-buin-zoo-chile.jpg'
 ---
 
 # Cómo obtener descuento en Buin Zoo: compra online, convenios y promos para pagar menos la entrada
