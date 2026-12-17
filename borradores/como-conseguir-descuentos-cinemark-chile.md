@@ -10,7 +10,7 @@ updated: '2026-12-16'
 draft: true
 keyword_principal: 'descuentos en Cinemark'
 
-image: ''
+image: '/images/articles/como-conseguir-descuentos-cinemark-chile.jpg'
 ---
 
 # Cómo conseguir descuentos en Cinemark: días, tarjetas y apps para pagar menos la entrada
