@@ -1,3 +1,21 @@
+// Registro de artículos publicados (metadata). El panel inserta/edita aquí al publicar.
+// El cuerpo de cada artículo vive en articulos/{id}.md.
+export type Article = {
+  id: string
+  slug: string
+  title: string
+  excerpt: string
+  category: string // slug de categorias.ts
+  type: 'noticia' | 'analisis' | 'reportaje' | 'entrevista' | 'opinion'
+  author: string
+  date: string // YYYY-MM-DD
+  readTime: string
+  image?: string
+  tags?: string[]
+  draft?: boolean
+}
+
+export const articles: Article[] = [
   {
     id: '54',
     slug: 'verano-2026-2027-calor-extremo-el-nino-chile',
@@ -34,24 +52,8 @@
     readTime: '4 min',
     tags: ['incendios forestales', 'conaf', 'senapred', 'verano', 'emergencia'],
     image: '/images/articles/incendios-forestales-104-comunas-riesgo-verano.jpg',
-  },// Registro de artículos publicados (metadata). El panel inserta/edita aquí al publicar.
-// El cuerpo de cada artículo vive en articulos/{id}.md.
-export type Article = {
-  id: string
-  slug: string
-  title: string
-  excerpt: string
-  category: string // slug de categorias.ts
-  type: 'noticia' | 'analisis' | 'reportaje' | 'entrevista' | 'opinion'
-  author: string
-  date: string // YYYY-MM-DD
-  readTime: string
-  image?: string
-  tags?: string[]
-  draft?: boolean
-}
+  },
 
-export const articles: Article[] = [
   {
     id: '36', image: '/images/articles/36.jpg',
     slug: 'binance-robo-cripto-6300-millones-mayor-hackeo-historia',
