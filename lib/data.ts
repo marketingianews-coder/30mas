@@ -561,7 +561,43 @@ export const articles: Article[] = [
     tags: ['vih', 'salud publica', 'prevencion'],
     image: '/images/articles/vih-record-tratamiento.jpg',
   },
-]
+  {
+    id: '51',
+    slug: 'alerta-sanitaria-region-metropolitana-rio-mapocho',
+    title: 'Alerta sanitaria en toda la Región Metropolitana por el Mapocho: qué significa y qué se recomienda',
+    excerpt: 'El Ministerio de Salud decretó alerta sanitaria para toda la RM tras la contaminación del río Mapocho con manganeso y otros metales. Qué habilita esta medida, por qué se tomó y qué precauciones recomiendan las autoridades a la población.',
+    category: 'salud',
+    type: 'noticia',
+    author: 'Redacción 30 Minutos Más',
+    date: '2026-12-23',
+    readTime: '4 min',
+    tags: ['alerta sanitaria', 'rio mapocho', 'region metropolitana', 'salud publica', 'manganeso'],
+    image: '/images/articles/alerta-sanitaria-region-metropolitana-rio-mapocho.jpg',
+  },  {
+    id: '52',
+    slug: 'manganeso-metales-pesados-mapocho-crisis-ambiental',
+    title: 'Manganeso y metales pesados en el Mapocho: la dimensión ambiental de la peor crisis del río',
+    excerpt: 'Más allá del agua potable, la contaminación del Mapocho deja una herencia ambiental difícil de revertir: metales que se acumulan en los sedimentos y un ecosistema que, según las autoridades, podría tardar años en recuperarse.',
+    category: 'medio-ambiente',
+    type: 'analisis',
+    author: 'Redacción 30 Minutos Más',
+    date: '2026-12-23',
+    readTime: '4 min',
+    tags: ['rio mapocho', 'manganeso', 'metales pesados', 'contaminacion', 'medio ambiente'],
+    image: '/images/articles/manganeso-metales-pesados-mapocho-crisis-ambiental.jpg',
+  },  {
+    id: '53',
+    slug: 'cargos-sma-anglo-american-investigacion-mapocho',
+    title: 'Crisis del Mapocho: los cargos contra Anglo American y las investigaciones en curso',
+    excerpt: 'La Superintendencia del Medio Ambiente formuló tres cargos contra Los Bronces, el Tribunal Ambiental autorizó paralizar faenas y la Fiscalía abrió indagatoria. El estado de las responsabilidades por el derrame que contaminó el río Mapocho.',
+    category: 'chile',
+    type: 'noticia',
+    author: 'Redacción 30 Minutos Más',
+    date: '2026-12-23',
+    readTime: '4 min',
+    tags: ['rio mapocho', 'anglo american', 'sma', 'tribunal ambiental', 'fiscalizacion'],
+    image: '/images/articles/cargos-sma-anglo-american-investigacion-mapocho.jpg',
+  },]
 
 export const publishedArticles = () => articles.filter((a) => !a.draft)
 export const articleBySlug = (slug: string) => articles.find((a) => a.slug === slug)
