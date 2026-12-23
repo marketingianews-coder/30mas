@@ -1,4 +1,40 @@
-// Registro de artículos publicados (metadata). El panel inserta/edita aquí al publicar.
+  {
+    id: '54',
+    slug: 'verano-2026-2027-calor-extremo-el-nino-chile',
+    title: 'Verano 2026-2027: Chile se prepara para uno de los más calurosos de su historia',
+    excerpt: 'Calor extremo, vientos fuertes y la influencia de El Niño anticipan un verano desafiante en Chile, con episodios sobre los 34 grados, avisos de altas temperaturas y 104 comunas en alto riesgo de incendios. Qué dicen las proyecciones.',
+    category: 'medio-ambiente',
+    type: 'noticia',
+    author: 'Redacción 30 Minutos Más',
+    date: '2026-12-23',
+    readTime: '4 min',
+    tags: ['verano', 'ola de calor', 'el nino', 'clima', 'chile'],
+    image: '/images/articles/verano-2026-2027-calor-extremo-el-nino-chile.jpg',
+  },  {
+    id: '55',
+    slug: 'ola-de-calor-como-protegerse-golpe-de-calor',
+    title: 'Ola de calor: cómo protegerse del golpe de calor durante el verano',
+    excerpt: 'Con avisos de altas temperaturas en varias regiones, conviene repasar las medidas básicas para enfrentar el calor extremo: hidratación, horarios de resguardo, cuidado de los grupos de riesgo y señales de alerta del golpe de calor.',
+    category: 'salud',
+    type: 'noticia',
+    author: 'Redacción 30 Minutos Más',
+    date: '2026-12-23',
+    readTime: '4 min',
+    tags: ['ola de calor', 'golpe de calor', 'salud', 'verano', 'prevencion'],
+    image: '/images/articles/ola-de-calor-como-protegerse-golpe-de-calor.jpg',
+  },  {
+    id: '56',
+    slug: 'incendios-forestales-104-comunas-riesgo-verano',
+    title: 'Incendios forestales: 104 comunas en alto riesgo de cara al verano en Chile',
+    excerpt: 'Chile enfrenta una temporada de incendios compleja: 104 comunas en alto riesgo, cientos de focos ya registrados por CONAF y alertas preventivas de Senapred. Qué dicen las cifras y cómo prevenir.',
+    category: 'chile',
+    type: 'noticia',
+    author: 'Redacción 30 Minutos Más',
+    date: '2026-12-23',
+    readTime: '4 min',
+    tags: ['incendios forestales', 'conaf', 'senapred', 'verano', 'emergencia'],
+    image: '/images/articles/incendios-forestales-104-comunas-riesgo-verano.jpg',
+  },// Registro de artículos publicados (metadata). El panel inserta/edita aquí al publicar.
 // El cuerpo de cada artículo vive en articulos/{id}.md.
 export type Article = {
   id: string
